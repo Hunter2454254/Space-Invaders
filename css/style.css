@@ -1,0 +1,48 @@
+body {
+}
+
+#menu,
+#gameOverScreen,
+#winScreen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.85);
+  z-index: 10;
+}
+
+h1 {
+  color: gold;
+  font-size: 64px;
+  text-shadow: 0 0 25px gold;
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: gold;
+  color: black;
+  font-weight: bold;
+}
+
+#hud {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  font-size: 28px;
+  font-weight: bold;
+  z-index: 5;
+}
+
+.hidden {
+  display: none !important;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USA Space Invaders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+  <h1>🇺🇸 USA SPACE INVADERS 🇺🇸</h1>
+  <p>Arrow Keys = Move | SPACE = Shoot</p>
+  <button onclick="startGame()">START GAME</button>
+</div>
+
+<div id="gameOverScreen" class="hidden">
+  <h1>GAME OVER</h1>
+  <button onclick="restartGame()">PLAY AGAIN</button>
+</div>
+
+<div id="winScreen" class="hidden">
+  <h1>🇺🇸 YOU SAVED AMERICA 🇺🇸</h1>
+  <button onclick="restartGame()">PLAY AGAIN</button>
+</div>
+
+<div id="hud" class="hidden">
+  <div id="score">Score: 0</div>
+  <div id="level">Level: 1</div>
+  <div id="lives">Lives: 3</div>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
